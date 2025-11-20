@@ -1,0 +1,4508 @@
+{
+  "venueId": "venue-500",
+  "name": "Event Center (500 seats)",
+  "map": {
+    "width": 2156,
+    "height": 1620
+  },
+  "sections": [
+    {
+      "id": "A01",
+      "label": "VIP 1",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A01-1-02",
+              "col": 2,
+              "x": 1836,
+              "y": 841,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-1-03",
+              "col": 3,
+              "x": 1832,
+              "y": 871,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A01-1-04",
+              "col": 4,
+              "x": 1827,
+              "y": 901,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-1-05",
+              "col": 5,
+              "x": 1820,
+              "y": 930,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-1-06",
+              "col": 6,
+              "x": 1811,
+              "y": 959,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A01-1-07",
+              "col": 7,
+              "x": 1801,
+              "y": 987,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-1-08",
+              "col": 8,
+              "x": 1789,
+              "y": 1015,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-1-09",
+              "col": 9,
+              "x": 1776,
+              "y": 1042,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A01-2-02",
+              "col": 2,
+              "x": 1876,
+              "y": 844,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-2-03",
+              "col": 3,
+              "x": 1872,
+              "y": 875,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-2-04",
+              "col": 4,
+              "x": 1867,
+              "y": 906,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-2-05",
+              "col": 5,
+              "x": 1859,
+              "y": 937,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A01-2-06",
+              "col": 6,
+              "x": 1850,
+              "y": 968,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A01-2-07",
+              "col": 7,
+              "x": 1839,
+              "y": 997,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A01-2-08",
+              "col": 8,
+              "x": 1827,
+              "y": 1026,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-2-09",
+              "col": 9,
+              "x": 1812,
+              "y": 1054,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A01-3-02",
+              "col": 2,
+              "x": 1916,
+              "y": 846,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-3-03",
+              "col": 3,
+              "x": 1912,
+              "y": 879,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-3-04",
+              "col": 4,
+              "x": 1906,
+              "y": 912,
+              "priceTier": 4,
+              "status": "held"
+            },
+            {
+              "id": "A01-3-05",
+              "col": 5,
+              "x": 1898,
+              "y": 944,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-3-06",
+              "col": 6,
+              "x": 1889,
+              "y": 976,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-3-07",
+              "col": 7,
+              "x": 1877,
+              "y": 1007,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-3-08",
+              "col": 8,
+              "x": 1864,
+              "y": 1037,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-3-09",
+              "col": 9,
+              "x": 1849,
+              "y": 1067,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "seats": [
+            {
+              "id": "A01-4-02",
+              "col": 2,
+              "x": 1956,
+              "y": 848,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-4-03",
+              "col": 3,
+              "x": 1952,
+              "y": 883,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-4-04",
+              "col": 4,
+              "x": 1945,
+              "y": 917,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-4-05",
+              "col": 5,
+              "x": 1937,
+              "y": 951,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A01-4-06",
+              "col": 6,
+              "x": 1927,
+              "y": 984,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-4-07",
+              "col": 7,
+              "x": 1915,
+              "y": 1017,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A01-4-08",
+              "col": 8,
+              "x": 1902,
+              "y": 1049,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A01-4-09",
+              "col": 9,
+              "x": 1886,
+              "y": 1079,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "label": "VIP 2",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A02-1-01",
+              "col": 1,
+              "x": 1761,
+              "y": 1067,
+              "priceTier": 4,
+              "status": "held"
+            },
+            {
+              "id": "A02-1-02",
+              "col": 2,
+              "x": 1744,
+              "y": 1092,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-1-03",
+              "col": 3,
+              "x": 1727,
+              "y": 1116,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-1-04",
+              "col": 4,
+              "x": 1708,
+              "y": 1138,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-1-05",
+              "col": 5,
+              "x": 1688,
+              "y": 1160,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A02-1-06",
+              "col": 6,
+              "x": 1667,
+              "y": 1180,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-1-07",
+              "col": 7,
+              "x": 1645,
+              "y": 1199,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-1-08",
+              "col": 8,
+              "x": 1623,
+              "y": 1216,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-1-09",
+              "col": 9,
+              "x": 1599,
+              "y": 1233,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A02-2-01",
+              "col": 1,
+              "x": 1797,
+              "y": 1081,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-2-02",
+              "col": 2,
+              "x": 1780,
+              "y": 1107,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-2-03",
+              "col": 3,
+              "x": 1761,
+              "y": 1132,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A02-2-04",
+              "col": 4,
+              "x": 1741,
+              "y": 1156,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-2-05",
+              "col": 5,
+              "x": 1720,
+              "y": 1178,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-2-06",
+              "col": 6,
+              "x": 1698,
+              "y": 1200,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-2-07",
+              "col": 7,
+              "x": 1675,
+              "y": 1219,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-2-08",
+              "col": 8,
+              "x": 1652,
+              "y": 1238,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A02-2-09",
+              "col": 9,
+              "x": 1627,
+              "y": 1255,
+              "priceTier": 4,
+              "status": "sold"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A02-3-01",
+              "col": 1,
+              "x": 1833,
+              "y": 1095,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-3-02",
+              "col": 2,
+              "x": 1815,
+              "y": 1122,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-3-03",
+              "col": 3,
+              "x": 1795,
+              "y": 1149,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-3-04",
+              "col": 4,
+              "x": 1775,
+              "y": 1173,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-3-05",
+              "col": 5,
+              "x": 1753,
+              "y": 1197,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-3-06",
+              "col": 6,
+              "x": 1730,
+              "y": 1219,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A02-3-07",
+              "col": 7,
+              "x": 1705,
+              "y": 1240,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-3-08",
+              "col": 8,
+              "x": 1680,
+              "y": 1259,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-3-09",
+              "col": 9,
+              "x": 1655,
+              "y": 1277,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "seats": [
+            {
+              "id": "A02-4-01",
+              "col": 1,
+              "x": 1869,
+              "y": 1109,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-4-02",
+              "col": 2,
+              "x": 1850,
+              "y": 1138,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-4-03",
+              "col": 3,
+              "x": 1830,
+              "y": 1165,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-4-04",
+              "col": 4,
+              "x": 1808,
+              "y": 1191,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-4-05",
+              "col": 5,
+              "x": 1785,
+              "y": 1216,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-4-06",
+              "col": 6,
+              "x": 1761,
+              "y": 1239,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-4-07",
+              "col": 7,
+              "x": 1736,
+              "y": 1261,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-4-08",
+              "col": 8,
+              "x": 1709,
+              "y": 1281,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A02-4-09",
+              "col": 9,
+              "x": 1683,
+              "y": 1300,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "label": "VIP 3",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A03-1-01",
+              "col": 1,
+              "x": 1575,
+              "y": 1247,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A03-1-02",
+              "col": 2,
+              "x": 1551,
+              "y": 1261,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-1-03",
+              "col": 3,
+              "x": 1526,
+              "y": 1273,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A03-1-04",
+              "col": 4,
+              "x": 1501,
+              "y": 1284,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-1-05",
+              "col": 5,
+              "x": 1476,
+              "y": 1294,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-1-06",
+              "col": 6,
+              "x": 1450,
+              "y": 1302,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A03-1-07",
+              "col": 7,
+              "x": 1425,
+              "y": 1310,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-1-08",
+              "col": 8,
+              "x": 1400,
+              "y": 1316,
+              "priceTier": 4,
+              "status": "held"
+            },
+            {
+              "id": "A03-1-09",
+              "col": 9,
+              "x": 1375,
+              "y": 1321,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A03-2-01",
+              "col": 1,
+              "x": 1602,
+              "y": 1271,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-2-02",
+              "col": 2,
+              "x": 1576,
+              "y": 1285,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-2-03",
+              "col": 3,
+              "x": 1550,
+              "y": 1298,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-2-04",
+              "col": 4,
+              "x": 1524,
+              "y": 1309,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-2-05",
+              "col": 5,
+              "x": 1497,
+              "y": 1319,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-2-06",
+              "col": 6,
+              "x": 1471,
+              "y": 1328,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-2-07",
+              "col": 7,
+              "x": 1444,
+              "y": 1336,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A03-2-08",
+              "col": 8,
+              "x": 1417,
+              "y": 1343,
+              "priceTier": 4,
+              "status": "held"
+            },
+            {
+              "id": "A03-2-09",
+              "col": 9,
+              "x": 1391,
+              "y": 1348,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A03-3-01",
+              "col": 1,
+              "x": 1628,
+              "y": 1294,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-3-02",
+              "col": 2,
+              "x": 1601,
+              "y": 1309,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A03-3-03",
+              "col": 3,
+              "x": 1574,
+              "y": 1322,
+              "priceTier": 4,
+              "status": "held"
+            },
+            {
+              "id": "A03-3-04",
+              "col": 4,
+              "x": 1546,
+              "y": 1334,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-3-05",
+              "col": 5,
+              "x": 1519,
+              "y": 1345,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A03-3-06",
+              "col": 6,
+              "x": 1491,
+              "y": 1354,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-3-07",
+              "col": 7,
+              "x": 1463,
+              "y": 1362,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-3-08",
+              "col": 8,
+              "x": 1435,
+              "y": 1369,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A03-3-09",
+              "col": 9,
+              "x": 1407,
+              "y": 1375,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "seats": [
+            {
+              "id": "A03-4-01",
+              "col": 1,
+              "x": 1655,
+              "y": 1317,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-4-02",
+              "col": 2,
+              "x": 1627,
+              "y": 1333,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-4-03",
+              "col": 3,
+              "x": 1598,
+              "y": 1347,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A03-4-04",
+              "col": 4,
+              "x": 1569,
+              "y": 1359,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-4-05",
+              "col": 5,
+              "x": 1540,
+              "y": 1371,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-4-06",
+              "col": 6,
+              "x": 1511,
+              "y": 1380,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-4-07",
+              "col": 7,
+              "x": 1482,
+              "y": 1389,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A03-4-08",
+              "col": 8,
+              "x": 1453,
+              "y": 1396,
+              "priceTier": 4,
+              "status": "reserved"
+            },
+            {
+              "id": "A03-4-09",
+              "col": 9,
+              "x": 1424,
+              "y": 1402,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "label": "VIP 4",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A04-1-01",
+              "col": 1,
+              "x": 1350,
+              "y": 1325,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-1-02",
+              "col": 2,
+              "x": 1326,
+              "y": 1329,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A04-1-03",
+              "col": 3,
+              "x": 1301,
+              "y": 1331,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-1-04",
+              "col": 4,
+              "x": 1278,
+              "y": 1333,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-1-05",
+              "col": 5,
+              "x": 1254,
+              "y": 1335,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-1-06",
+              "col": 6,
+              "x": 1231,
+              "y": 1336,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-1-07",
+              "col": 7,
+              "x": 1208,
+              "y": 1336,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-1-08",
+              "col": 8,
+              "x": 1186,
+              "y": 1336,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-1-09",
+              "col": 9,
+              "x": 1164,
+              "y": 1336,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A04-2-01",
+              "col": 1,
+              "x": 1365,
+              "y": 1353,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-2-02",
+              "col": 2,
+              "x": 1339,
+              "y": 1356,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-2-03",
+              "col": 3,
+              "x": 1314,
+              "y": 1359,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-2-04",
+              "col": 4,
+              "x": 1289,
+              "y": 1361,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A04-2-05",
+              "col": 5,
+              "x": 1264,
+              "y": 1362,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-2-06",
+              "col": 6,
+              "x": 1240,
+              "y": 1363,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-2-07",
+              "col": 7,
+              "x": 1216,
+              "y": 1364,
+              "priceTier": 4,
+              "status": "held"
+            },
+            {
+              "id": "A04-2-08",
+              "col": 8,
+              "x": 1193,
+              "y": 1364,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A04-2-09",
+              "col": 9,
+              "x": 1170,
+              "y": 1364,
+              "priceTier": 4,
+              "status": "sold"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A04-3-01",
+              "col": 1,
+              "x": 1380,
+              "y": 1380,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-3-02",
+              "col": 2,
+              "x": 1353,
+              "y": 1383,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-3-03",
+              "col": 3,
+              "x": 1326,
+              "y": 1386,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A04-3-04",
+              "col": 4,
+              "x": 1300,
+              "y": 1388,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A04-3-05",
+              "col": 5,
+              "x": 1274,
+              "y": 1390,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-3-06",
+              "col": 6,
+              "x": 1249,
+              "y": 1391,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-3-07",
+              "col": 7,
+              "x": 1224,
+              "y": 1392,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-3-08",
+              "col": 8,
+              "x": 1199,
+              "y": 1392,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-3-09",
+              "col": 9,
+              "x": 1175,
+              "y": 1392,
+              "priceTier": 4,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "seats": [
+            {
+              "id": "A04-4-01",
+              "col": 1,
+              "x": 1395,
+              "y": 1407,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-4-02",
+              "col": 2,
+              "x": 1367,
+              "y": 1411,
+              "priceTier": 4,
+              "status": "held"
+            },
+            {
+              "id": "A04-4-03",
+              "col": 3,
+              "x": 1339,
+              "y": 1414,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A04-4-04",
+              "col": 4,
+              "x": 1311,
+              "y": 1416,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-4-05",
+              "col": 5,
+              "x": 1284,
+              "y": 1418,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-4-06",
+              "col": 6,
+              "x": 1258,
+              "y": 1419,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-4-07",
+              "col": 7,
+              "x": 1231,
+              "y": 1419,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-4-08",
+              "col": 8,
+              "x": 1206,
+              "y": 1420,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A04-4-09",
+              "col": 9,
+              "x": 1180,
+              "y": 1420,
+              "priceTier": 4,
+              "status": "sold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "label": "VIP 5",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A05-1-01",
+              "col": 1,
+              "x": 1143,
+              "y": 1336,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A05-1-02",
+              "col": 2,
+              "x": 1121,
+              "y": 1336,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A05-1-03",
+              "col": 3,
+              "x": 1100,
+              "y": 1336,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A05-1-07",
+              "col": 7,
+              "x": 1016,
+              "y": 1336,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A05-1-08",
+              "col": 8,
+              "x": 995,
+              "y": 1336,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A05-1-09",
+              "col": 9,
+              "x": 973,
+              "y": 1336,
+              "priceTier": 3,
+              "status": "held"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A05-2-01",
+              "col": 1,
+              "x": 1147,
+              "y": 1364,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A05-2-02",
+              "col": 2,
+              "x": 1124,
+              "y": 1364,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A05-2-03",
+              "col": 3,
+              "x": 1102,
+              "y": 1364,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A05-2-07",
+              "col": 7,
+              "x": 1014,
+              "y": 1364,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A05-2-08",
+              "col": 8,
+              "x": 992,
+              "y": 1364,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A05-2-09",
+              "col": 9,
+              "x": 969,
+              "y": 1364,
+              "priceTier": 3,
+              "status": "reserved"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A05-3-01",
+              "col": 1,
+              "x": 1151,
+              "y": 1392,
+              "priceTier": 4,
+              "status": "held"
+            },
+            {
+              "id": "A05-3-02",
+              "col": 2,
+              "x": 1128,
+              "y": 1392,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A05-3-03",
+              "col": 3,
+              "x": 1104,
+              "y": 1392,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A05-3-07",
+              "col": 7,
+              "x": 1012,
+              "y": 1392,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A05-3-08",
+              "col": 8,
+              "x": 988,
+              "y": 1392,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A05-3-09",
+              "col": 9,
+              "x": 965,
+              "y": 1392,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "seats": [
+            {
+              "id": "A05-4-01",
+              "col": 1,
+              "x": 1156,
+              "y": 1420,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A05-4-02",
+              "col": 2,
+              "x": 1131,
+              "y": 1419,
+              "priceTier": 4,
+              "status": "available"
+            },
+            {
+              "id": "A05-4-03",
+              "col": 3,
+              "x": 1106,
+              "y": 1419,
+              "priceTier": 4,
+              "status": "sold"
+            },
+            {
+              "id": "A05-4-07",
+              "col": 7,
+              "x": 1010,
+              "y": 1419,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A05-4-08",
+              "col": 8,
+              "x": 985,
+              "y": 1419,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A05-4-09",
+              "col": 9,
+              "x": 960,
+              "y": 1420,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "label": "VIP 6",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A06-1-01",
+              "col": 1,
+              "x": 952,
+              "y": 1336,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-1-02",
+              "col": 2,
+              "x": 930,
+              "y": 1336,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-1-03",
+              "col": 3,
+              "x": 908,
+              "y": 1336,
+              "priceTier": 3,
+              "status": "reserved"
+            },
+            {
+              "id": "A06-1-04",
+              "col": 4,
+              "x": 885,
+              "y": 1336,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A06-1-05",
+              "col": 5,
+              "x": 862,
+              "y": 1335,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-1-06",
+              "col": 6,
+              "x": 838,
+              "y": 1333,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-1-07",
+              "col": 7,
+              "x": 815,
+              "y": 1331,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-1-08",
+              "col": 8,
+              "x": 790,
+              "y": 1329,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-1-09",
+              "col": 9,
+              "x": 766,
+              "y": 1325,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A06-2-01",
+              "col": 1,
+              "x": 946,
+              "y": 1364,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-2-02",
+              "col": 2,
+              "x": 923,
+              "y": 1364,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-2-03",
+              "col": 3,
+              "x": 900,
+              "y": 1364,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-2-04",
+              "col": 4,
+              "x": 876,
+              "y": 1363,
+              "priceTier": 3,
+              "status": "reserved"
+            },
+            {
+              "id": "A06-2-05",
+              "col": 5,
+              "x": 852,
+              "y": 1362,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-2-06",
+              "col": 6,
+              "x": 827,
+              "y": 1361,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-2-07",
+              "col": 7,
+              "x": 802,
+              "y": 1359,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-2-08",
+              "col": 8,
+              "x": 777,
+              "y": 1356,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-2-09",
+              "col": 9,
+              "x": 751,
+              "y": 1353,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A06-3-01",
+              "col": 1,
+              "x": 941,
+              "y": 1392,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A06-3-02",
+              "col": 2,
+              "x": 917,
+              "y": 1392,
+              "priceTier": 3,
+              "status": "reserved"
+            },
+            {
+              "id": "A06-3-03",
+              "col": 3,
+              "x": 892,
+              "y": 1392,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-3-04",
+              "col": 4,
+              "x": 867,
+              "y": 1391,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-3-05",
+              "col": 5,
+              "x": 842,
+              "y": 1390,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A06-3-06",
+              "col": 6,
+              "x": 816,
+              "y": 1388,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-3-07",
+              "col": 7,
+              "x": 790,
+              "y": 1386,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-3-08",
+              "col": 8,
+              "x": 763,
+              "y": 1383,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A06-3-09",
+              "col": 9,
+              "x": 736,
+              "y": 1380,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "seats": [
+            {
+              "id": "A06-4-01",
+              "col": 1,
+              "x": 936,
+              "y": 1420,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A06-4-02",
+              "col": 2,
+              "x": 910,
+              "y": 1420,
+              "priceTier": 3,
+              "status": "reserved"
+            },
+            {
+              "id": "A06-4-03",
+              "col": 3,
+              "x": 885,
+              "y": 1419,
+              "priceTier": 3,
+              "status": "held"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "label": "VIP 7",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A07-1-01",
+              "col": 1,
+              "x": 741,
+              "y": 1321,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-1-02",
+              "col": 2,
+              "x": 716,
+              "y": 1316,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-1-03",
+              "col": 3,
+              "x": 691,
+              "y": 1310,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-1-04",
+              "col": 4,
+              "x": 666,
+              "y": 1302,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-1-05",
+              "col": 5,
+              "x": 640,
+              "y": 1294,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-1-06",
+              "col": 6,
+              "x": 615,
+              "y": 1284,
+              "priceTier": 3,
+              "status": "held"
+            },
+            {
+              "id": "A07-1-07",
+              "col": 7,
+              "x": 590,
+              "y": 1273,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-1-08",
+              "col": 8,
+              "x": 565,
+              "y": 1261,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A07-1-09",
+              "col": 9,
+              "x": 541,
+              "y": 1247,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A07-2-01",
+              "col": 1,
+              "x": 725,
+              "y": 1348,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-2-02",
+              "col": 2,
+              "x": 699,
+              "y": 1343,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-2-03",
+              "col": 3,
+              "x": 672,
+              "y": 1336,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-2-04",
+              "col": 4,
+              "x": 645,
+              "y": 1328,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-2-05",
+              "col": 5,
+              "x": 619,
+              "y": 1319,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A07-2-06",
+              "col": 6,
+              "x": 592,
+              "y": 1309,
+              "priceTier": 3,
+              "status": "reserved"
+            },
+            {
+              "id": "A07-2-07",
+              "col": 7,
+              "x": 566,
+              "y": 1298,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-2-08",
+              "col": 8,
+              "x": 540,
+              "y": 1285,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-2-09",
+              "col": 9,
+              "x": 514,
+              "y": 1271,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A07-3-01",
+              "col": 1,
+              "x": 709,
+              "y": 1375,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-3-02",
+              "col": 2,
+              "x": 681,
+              "y": 1369,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-3-03",
+              "col": 3,
+              "x": 653,
+              "y": 1362,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-3-04",
+              "col": 4,
+              "x": 625,
+              "y": 1354,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-3-05",
+              "col": 5,
+              "x": 597,
+              "y": 1345,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-3-06",
+              "col": 6,
+              "x": 570,
+              "y": 1334,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-3-07",
+              "col": 7,
+              "x": 542,
+              "y": 1322,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-3-08",
+              "col": 8,
+              "x": 515,
+              "y": 1309,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A07-3-09",
+              "col": 9,
+              "x": 488,
+              "y": 1294,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "label": "VIP 8",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A08-1-01",
+              "col": 1,
+              "x": 517,
+              "y": 1233,
+              "priceTier": 3,
+              "status": "reserved"
+            },
+            {
+              "id": "A08-1-02",
+              "col": 2,
+              "x": 493,
+              "y": 1216,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-1-03",
+              "col": 3,
+              "x": 471,
+              "y": 1199,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A08-1-04",
+              "col": 4,
+              "x": 449,
+              "y": 1180,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-1-05",
+              "col": 5,
+              "x": 428,
+              "y": 1160,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-1-06",
+              "col": 6,
+              "x": 408,
+              "y": 1138,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-1-07",
+              "col": 7,
+              "x": 389,
+              "y": 1116,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-1-08",
+              "col": 8,
+              "x": 372,
+              "y": 1092,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-1-09",
+              "col": 9,
+              "x": 355,
+              "y": 1067,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A08-2-01",
+              "col": 1,
+              "x": 489,
+              "y": 1255,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-2-02",
+              "col": 2,
+              "x": 464,
+              "y": 1238,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-2-03",
+              "col": 3,
+              "x": 441,
+              "y": 1219,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-2-04",
+              "col": 4,
+              "x": 418,
+              "y": 1200,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-2-05",
+              "col": 5,
+              "x": 396,
+              "y": 1178,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-2-06",
+              "col": 6,
+              "x": 375,
+              "y": 1156,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-2-07",
+              "col": 7,
+              "x": 355,
+              "y": 1132,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-2-08",
+              "col": 8,
+              "x": 336,
+              "y": 1107,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-2-09",
+              "col": 9,
+              "x": 319,
+              "y": 1081,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A08-3-01",
+              "col": 1,
+              "x": 461,
+              "y": 1277,
+              "priceTier": 3,
+              "status": "sold"
+            },
+            {
+              "id": "A08-3-02",
+              "col": 2,
+              "x": 436,
+              "y": 1259,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-3-03",
+              "col": 3,
+              "x": 411,
+              "y": 1240,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-3-04",
+              "col": 4,
+              "x": 386,
+              "y": 1219,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-3-05",
+              "col": 5,
+              "x": 363,
+              "y": 1197,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-3-06",
+              "col": 6,
+              "x": 341,
+              "y": 1173,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-3-07",
+              "col": 7,
+              "x": 321,
+              "y": 1149,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-3-08",
+              "col": 8,
+              "x": 301,
+              "y": 1122,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A08-3-09",
+              "col": 9,
+              "x": 283,
+              "y": 1095,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "label": "VIP 9",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A09-1-01",
+              "col": 1,
+              "x": 340,
+              "y": 1042,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-1-02",
+              "col": 2,
+              "x": 327,
+              "y": 1015,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-1-03",
+              "col": 3,
+              "x": 315,
+              "y": 987,
+              "priceTier": 3,
+              "status": "reserved"
+            },
+            {
+              "id": "A09-1-04",
+              "col": 4,
+              "x": 305,
+              "y": 959,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-1-05",
+              "col": 5,
+              "x": 296,
+              "y": 930,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-1-06",
+              "col": 6,
+              "x": 289,
+              "y": 901,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-1-07",
+              "col": 7,
+              "x": 284,
+              "y": 871,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-1-08",
+              "col": 8,
+              "x": 280,
+              "y": 841,
+              "priceTier": 3,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A09-2-01",
+              "col": 1,
+              "x": 304,
+              "y": 1054,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-2-02",
+              "col": 2,
+              "x": 289,
+              "y": 1026,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-2-03",
+              "col": 3,
+              "x": 277,
+              "y": 997,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-2-04",
+              "col": 4,
+              "x": 266,
+              "y": 968,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-2-05",
+              "col": 5,
+              "x": 257,
+              "y": 937,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-2-06",
+              "col": 6,
+              "x": 249,
+              "y": 906,
+              "priceTier": 3,
+              "status": "held"
+            },
+            {
+              "id": "A09-2-07",
+              "col": 7,
+              "x": 244,
+              "y": 875,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-2-08",
+              "col": 8,
+              "x": 240,
+              "y": 844,
+              "priceTier": 3,
+              "status": "sold"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A09-3-01",
+              "col": 1,
+              "x": 267,
+              "y": 1067,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-3-02",
+              "col": 2,
+              "x": 252,
+              "y": 1037,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-3-03",
+              "col": 3,
+              "x": 239,
+              "y": 1007,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-3-04",
+              "col": 4,
+              "x": 227,
+              "y": 976,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-3-05",
+              "col": 5,
+              "x": 218,
+              "y": 944,
+              "priceTier": 3,
+              "status": "reserved"
+            },
+            {
+              "id": "A09-3-06",
+              "col": 6,
+              "x": 210,
+              "y": 912,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-3-07",
+              "col": 7,
+              "x": 204,
+              "y": 879,
+              "priceTier": 3,
+              "status": "available"
+            },
+            {
+              "id": "A09-3-08",
+              "col": 8,
+              "x": 200,
+              "y": 846,
+              "priceTier": 3,
+              "status": "held"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "label": "VIP 10",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A10-1-02",
+              "col": 2,
+              "x": 280,
+              "y": 751,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-1-03",
+              "col": 3,
+              "x": 284,
+              "y": 721,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-1-04",
+              "col": 4,
+              "x": 289,
+              "y": 691,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-1-05",
+              "col": 5,
+              "x": 296,
+              "y": 662,
+              "priceTier": 1,
+              "status": "held"
+            },
+            {
+              "id": "A10-1-06",
+              "col": 6,
+              "x": 305,
+              "y": 633,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-1-07",
+              "col": 7,
+              "x": 315,
+              "y": 605,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-1-08",
+              "col": 8,
+              "x": 327,
+              "y": 577,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-1-09",
+              "col": 9,
+              "x": 340,
+              "y": 550,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A10-2-02",
+              "col": 2,
+              "x": 240,
+              "y": 748,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-2-03",
+              "col": 3,
+              "x": 244,
+              "y": 717,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-2-04",
+              "col": 4,
+              "x": 249,
+              "y": 686,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-2-05",
+              "col": 5,
+              "x": 257,
+              "y": 655,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-2-06",
+              "col": 6,
+              "x": 266,
+              "y": 624,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-2-07",
+              "col": 7,
+              "x": 277,
+              "y": 595,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-2-08",
+              "col": 8,
+              "x": 289,
+              "y": 566,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-2-09",
+              "col": 9,
+              "x": 304,
+              "y": 538,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A10-3-02",
+              "col": 2,
+              "x": 200,
+              "y": 746,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-3-03",
+              "col": 3,
+              "x": 204,
+              "y": 713,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-3-04",
+              "col": 4,
+              "x": 210,
+              "y": 680,
+              "priceTier": 1,
+              "status": "reserved"
+            },
+            {
+              "id": "A10-3-05",
+              "col": 5,
+              "x": 218,
+              "y": 648,
+              "priceTier": 1,
+              "status": "held"
+            },
+            {
+              "id": "A10-3-06",
+              "col": 6,
+              "x": 227,
+              "y": 616,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-3-07",
+              "col": 7,
+              "x": 239,
+              "y": 585,
+              "priceTier": 1,
+              "status": "held"
+            },
+            {
+              "id": "A10-3-08",
+              "col": 8,
+              "x": 252,
+              "y": 555,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A10-3-09",
+              "col": 9,
+              "x": 267,
+              "y": 525,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "label": "VIP 11",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A11-1-01",
+              "col": 1,
+              "x": 355,
+              "y": 525,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-1-02",
+              "col": 2,
+              "x": 372,
+              "y": 500,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-1-03",
+              "col": 3,
+              "x": 389,
+              "y": 476,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-1-04",
+              "col": 4,
+              "x": 408,
+              "y": 454,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-1-05",
+              "col": 5,
+              "x": 428,
+              "y": 432,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A11-1-06",
+              "col": 6,
+              "x": 449,
+              "y": 412,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-1-07",
+              "col": 7,
+              "x": 471,
+              "y": 393,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A11-1-08",
+              "col": 8,
+              "x": 493,
+              "y": 376,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-1-09",
+              "col": 9,
+              "x": 517,
+              "y": 359,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A11-2-01",
+              "col": 1,
+              "x": 319,
+              "y": 511,
+              "priceTier": 1,
+              "status": "reserved"
+            },
+            {
+              "id": "A11-2-02",
+              "col": 2,
+              "x": 336,
+              "y": 485,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-2-03",
+              "col": 3,
+              "x": 355,
+              "y": 460,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-2-04",
+              "col": 4,
+              "x": 375,
+              "y": 436,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-2-05",
+              "col": 5,
+              "x": 396,
+              "y": 414,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-2-06",
+              "col": 6,
+              "x": 418,
+              "y": 392,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-2-07",
+              "col": 7,
+              "x": 441,
+              "y": 373,
+              "priceTier": 1,
+              "status": "held"
+            },
+            {
+              "id": "A11-2-08",
+              "col": 8,
+              "x": 464,
+              "y": 354,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-2-09",
+              "col": 9,
+              "x": 489,
+              "y": 337,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A11-3-01",
+              "col": 1,
+              "x": 283,
+              "y": 497,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-3-02",
+              "col": 2,
+              "x": 301,
+              "y": 470,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-3-03",
+              "col": 3,
+              "x": 321,
+              "y": 443,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-3-04",
+              "col": 4,
+              "x": 341,
+              "y": 419,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-3-05",
+              "col": 5,
+              "x": 363,
+              "y": 395,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-3-06",
+              "col": 6,
+              "x": 386,
+              "y": 373,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A11-3-07",
+              "col": 7,
+              "x": 411,
+              "y": 352,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-3-08",
+              "col": 8,
+              "x": 436,
+              "y": 333,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A11-3-09",
+              "col": 9,
+              "x": 461,
+              "y": 315,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "label": "VIP 12",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A12-1-01",
+              "col": 1,
+              "x": 541,
+              "y": 345,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-1-02",
+              "col": 2,
+              "x": 565,
+              "y": 331,
+              "priceTier": 1,
+              "status": "reserved"
+            },
+            {
+              "id": "A12-1-03",
+              "col": 3,
+              "x": 590,
+              "y": 319,
+              "priceTier": 1,
+              "status": "held"
+            },
+            {
+              "id": "A12-1-04",
+              "col": 4,
+              "x": 615,
+              "y": 308,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A12-1-05",
+              "col": 5,
+              "x": 640,
+              "y": 298,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-1-06",
+              "col": 6,
+              "x": 666,
+              "y": 290,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-1-07",
+              "col": 7,
+              "x": 691,
+              "y": 282,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-1-08",
+              "col": 8,
+              "x": 716,
+              "y": 276,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-1-09",
+              "col": 9,
+              "x": 741,
+              "y": 271,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A12-2-01",
+              "col": 1,
+              "x": 514,
+              "y": 321,
+              "priceTier": 1,
+              "status": "reserved"
+            },
+            {
+              "id": "A12-2-02",
+              "col": 2,
+              "x": 540,
+              "y": 307,
+              "priceTier": 1,
+              "status": "held"
+            },
+            {
+              "id": "A12-2-03",
+              "col": 3,
+              "x": 566,
+              "y": 294,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-2-04",
+              "col": 4,
+              "x": 592,
+              "y": 283,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A12-2-05",
+              "col": 5,
+              "x": 619,
+              "y": 273,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-2-06",
+              "col": 6,
+              "x": 645,
+              "y": 264,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-2-07",
+              "col": 7,
+              "x": 672,
+              "y": 256,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-2-08",
+              "col": 8,
+              "x": 699,
+              "y": 249,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-2-09",
+              "col": 9,
+              "x": 725,
+              "y": 244,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A12-3-01",
+              "col": 1,
+              "x": 488,
+              "y": 298,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-3-02",
+              "col": 2,
+              "x": 515,
+              "y": 283,
+              "priceTier": 1,
+              "status": "held"
+            },
+            {
+              "id": "A12-3-03",
+              "col": 3,
+              "x": 542,
+              "y": 270,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-3-04",
+              "col": 4,
+              "x": 570,
+              "y": 258,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A12-3-05",
+              "col": 5,
+              "x": 597,
+              "y": 247,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-3-06",
+              "col": 6,
+              "x": 625,
+              "y": 238,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-3-07",
+              "col": 7,
+              "x": 653,
+              "y": 230,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-3-08",
+              "col": 8,
+              "x": 681,
+              "y": 223,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A12-3-09",
+              "col": 9,
+              "x": 709,
+              "y": 217,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "label": "VIP 13",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A13-1-01",
+              "col": 1,
+              "x": 766,
+              "y": 267,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-1-02",
+              "col": 2,
+              "x": 790,
+              "y": 263,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A13-1-03",
+              "col": 3,
+              "x": 815,
+              "y": 261,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-1-04",
+              "col": 4,
+              "x": 838,
+              "y": 259,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-1-05",
+              "col": 5,
+              "x": 862,
+              "y": 257,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-1-06",
+              "col": 6,
+              "x": 885,
+              "y": 256,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-1-07",
+              "col": 7,
+              "x": 908,
+              "y": 256,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-1-08",
+              "col": 8,
+              "x": 930,
+              "y": 256,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-1-09",
+              "col": 9,
+              "x": 952,
+              "y": 256,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A13-2-01",
+              "col": 1,
+              "x": 751,
+              "y": 239,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-2-02",
+              "col": 2,
+              "x": 777,
+              "y": 236,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-2-03",
+              "col": 3,
+              "x": 802,
+              "y": 233,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-2-04",
+              "col": 4,
+              "x": 827,
+              "y": 231,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A13-2-05",
+              "col": 5,
+              "x": 852,
+              "y": 230,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A13-2-06",
+              "col": 6,
+              "x": 876,
+              "y": 229,
+              "priceTier": 1,
+              "status": "reserved"
+            },
+            {
+              "id": "A13-2-07",
+              "col": 7,
+              "x": 900,
+              "y": 228,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-2-08",
+              "col": 8,
+              "x": 923,
+              "y": 228,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-2-09",
+              "col": 9,
+              "x": 946,
+              "y": 228,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A13-3-01",
+              "col": 1,
+              "x": 736,
+              "y": 212,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-3-02",
+              "col": 2,
+              "x": 763,
+              "y": 209,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-3-03",
+              "col": 3,
+              "x": 790,
+              "y": 206,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-3-04",
+              "col": 4,
+              "x": 816,
+              "y": 204,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-3-05",
+              "col": 5,
+              "x": 842,
+              "y": 202,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-3-06",
+              "col": 6,
+              "x": 867,
+              "y": 201,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-3-07",
+              "col": 7,
+              "x": 892,
+              "y": 200,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A13-3-08",
+              "col": 8,
+              "x": 917,
+              "y": 200,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A13-3-09",
+              "col": 9,
+              "x": 941,
+              "y": 200,
+              "priceTier": 1,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "label": "VIP 14",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A14-1-01",
+              "col": 1,
+              "x": 973,
+              "y": 256,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A14-1-02",
+              "col": 2,
+              "x": 995,
+              "y": 256,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A14-1-03",
+              "col": 3,
+              "x": 1016,
+              "y": 256,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A14-1-07",
+              "col": 7,
+              "x": 1100,
+              "y": 256,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A14-1-08",
+              "col": 8,
+              "x": 1121,
+              "y": 256,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A14-1-09",
+              "col": 9,
+              "x": 1143,
+              "y": 256,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A14-2-01",
+              "col": 1,
+              "x": 969,
+              "y": 228,
+              "priceTier": 1,
+              "status": "reserved"
+            },
+            {
+              "id": "A14-2-02",
+              "col": 2,
+              "x": 992,
+              "y": 228,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A14-2-03",
+              "col": 3,
+              "x": 1014,
+              "y": 228,
+              "priceTier": 1,
+              "status": "sold"
+            },
+            {
+              "id": "A14-2-07",
+              "col": 7,
+              "x": 1102,
+              "y": 228,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A14-2-08",
+              "col": 8,
+              "x": 1124,
+              "y": 228,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A14-2-09",
+              "col": 9,
+              "x": 1147,
+              "y": 228,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A14-3-01",
+              "col": 1,
+              "x": 965,
+              "y": 200,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A14-3-02",
+              "col": 2,
+              "x": 988,
+              "y": 200,
+              "priceTier": 1,
+              "status": "available"
+            },
+            {
+              "id": "A14-3-03",
+              "col": 3,
+              "x": 1012,
+              "y": 200,
+              "priceTier": 1,
+              "status": "reserved"
+            },
+            {
+              "id": "A14-3-07",
+              "col": 7,
+              "x": 1104,
+              "y": 200,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A14-3-08",
+              "col": 8,
+              "x": 1128,
+              "y": 200,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A14-3-09",
+              "col": 9,
+              "x": 1151,
+              "y": 200,
+              "priceTier": 2,
+              "status": "reserved"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "label": "VIP 15",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A15-1-01",
+              "col": 1,
+              "x": 1164,
+              "y": 256,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-1-02",
+              "col": 2,
+              "x": 1186,
+              "y": 256,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A15-1-03",
+              "col": 3,
+              "x": 1208,
+              "y": 256,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-1-04",
+              "col": 4,
+              "x": 1231,
+              "y": 256,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-1-05",
+              "col": 5,
+              "x": 1254,
+              "y": 257,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-1-06",
+              "col": 6,
+              "x": 1278,
+              "y": 259,
+              "priceTier": 2,
+              "status": "reserved"
+            },
+            {
+              "id": "A15-1-07",
+              "col": 7,
+              "x": 1301,
+              "y": 261,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A15-1-08",
+              "col": 8,
+              "x": 1326,
+              "y": 263,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-1-09",
+              "col": 9,
+              "x": 1350,
+              "y": 267,
+              "priceTier": 2,
+              "status": "held"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A15-2-01",
+              "col": 1,
+              "x": 1170,
+              "y": 228,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A15-2-02",
+              "col": 2,
+              "x": 1193,
+              "y": 228,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-2-03",
+              "col": 3,
+              "x": 1216,
+              "y": 228,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-2-04",
+              "col": 4,
+              "x": 1240,
+              "y": 229,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-2-05",
+              "col": 5,
+              "x": 1264,
+              "y": 230,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-2-06",
+              "col": 6,
+              "x": 1289,
+              "y": 231,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-2-07",
+              "col": 7,
+              "x": 1314,
+              "y": 233,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-2-08",
+              "col": 8,
+              "x": 1339,
+              "y": 236,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A15-2-09",
+              "col": 9,
+              "x": 1365,
+              "y": 239,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A15-3-01",
+              "col": 1,
+              "x": 1175,
+              "y": 200,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-3-02",
+              "col": 2,
+              "x": 1199,
+              "y": 200,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-3-03",
+              "col": 3,
+              "x": 1224,
+              "y": 200,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-3-04",
+              "col": 4,
+              "x": 1249,
+              "y": 201,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A15-3-05",
+              "col": 5,
+              "x": 1274,
+              "y": 202,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-3-06",
+              "col": 6,
+              "x": 1300,
+              "y": 204,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-3-07",
+              "col": 7,
+              "x": 1326,
+              "y": 206,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A15-3-08",
+              "col": 8,
+              "x": 1353,
+              "y": 209,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A15-3-09",
+              "col": 9,
+              "x": 1380,
+              "y": 212,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "label": "VIP 16",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A16-1-01",
+              "col": 1,
+              "x": 1375,
+              "y": 271,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-1-02",
+              "col": 2,
+              "x": 1400,
+              "y": 276,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A16-1-03",
+              "col": 3,
+              "x": 1425,
+              "y": 282,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-1-04",
+              "col": 4,
+              "x": 1450,
+              "y": 290,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-1-05",
+              "col": 5,
+              "x": 1476,
+              "y": 298,
+              "priceTier": 2,
+              "status": "reserved"
+            },
+            {
+              "id": "A16-1-06",
+              "col": 6,
+              "x": 1501,
+              "y": 308,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-1-07",
+              "col": 7,
+              "x": 1526,
+              "y": 319,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A16-1-08",
+              "col": 8,
+              "x": 1551,
+              "y": 331,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-1-09",
+              "col": 9,
+              "x": 1575,
+              "y": 345,
+              "priceTier": 2,
+              "status": "sold"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A16-2-01",
+              "col": 1,
+              "x": 1391,
+              "y": 244,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-2-02",
+              "col": 2,
+              "x": 1417,
+              "y": 249,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-2-03",
+              "col": 3,
+              "x": 1444,
+              "y": 256,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-2-04",
+              "col": 4,
+              "x": 1471,
+              "y": 264,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-2-05",
+              "col": 5,
+              "x": 1497,
+              "y": 273,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-2-06",
+              "col": 6,
+              "x": 1524,
+              "y": 283,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-2-07",
+              "col": 7,
+              "x": 1550,
+              "y": 294,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A16-2-08",
+              "col": 8,
+              "x": 1576,
+              "y": 307,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A16-2-09",
+              "col": 9,
+              "x": 1602,
+              "y": 321,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A16-3-01",
+              "col": 1,
+              "x": 1407,
+              "y": 217,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A16-3-02",
+              "col": 2,
+              "x": 1435,
+              "y": 223,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-3-03",
+              "col": 3,
+              "x": 1463,
+              "y": 230,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-3-04",
+              "col": 4,
+              "x": 1491,
+              "y": 238,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-3-05",
+              "col": 5,
+              "x": 1519,
+              "y": 247,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A16-3-06",
+              "col": 6,
+              "x": 1546,
+              "y": 258,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-3-07",
+              "col": 7,
+              "x": 1574,
+              "y": 270,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-3-08",
+              "col": 8,
+              "x": 1601,
+              "y": 283,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A16-3-09",
+              "col": 9,
+              "x": 1628,
+              "y": 298,
+              "priceTier": 2,
+              "status": "sold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "label": "VIP 17",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A17-1-01",
+              "col": 1,
+              "x": 1599,
+              "y": 359,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-1-02",
+              "col": 2,
+              "x": 1623,
+              "y": 376,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-1-03",
+              "col": 3,
+              "x": 1645,
+              "y": 393,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-1-04",
+              "col": 4,
+              "x": 1667,
+              "y": 412,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-1-05",
+              "col": 5,
+              "x": 1688,
+              "y": 432,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-1-06",
+              "col": 6,
+              "x": 1708,
+              "y": 454,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-1-07",
+              "col": 7,
+              "x": 1727,
+              "y": 476,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-1-08",
+              "col": 8,
+              "x": 1744,
+              "y": 500,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-1-09",
+              "col": 9,
+              "x": 1761,
+              "y": 525,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A17-2-01",
+              "col": 1,
+              "x": 1627,
+              "y": 337,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-2-02",
+              "col": 2,
+              "x": 1652,
+              "y": 354,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-2-03",
+              "col": 3,
+              "x": 1675,
+              "y": 373,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A17-2-04",
+              "col": 4,
+              "x": 1698,
+              "y": 392,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-2-05",
+              "col": 5,
+              "x": 1720,
+              "y": 414,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-2-06",
+              "col": 6,
+              "x": 1741,
+              "y": 436,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-2-07",
+              "col": 7,
+              "x": 1761,
+              "y": 460,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-2-08",
+              "col": 8,
+              "x": 1780,
+              "y": 485,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-2-09",
+              "col": 9,
+              "x": 1797,
+              "y": 511,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A17-3-01",
+              "col": 1,
+              "x": 1655,
+              "y": 315,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-3-02",
+              "col": 2,
+              "x": 1680,
+              "y": 333,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A17-3-03",
+              "col": 3,
+              "x": 1705,
+              "y": 352,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A17-3-04",
+              "col": 4,
+              "x": 1730,
+              "y": 373,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-3-05",
+              "col": 5,
+              "x": 1753,
+              "y": 395,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-3-06",
+              "col": 6,
+              "x": 1775,
+              "y": 419,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-3-07",
+              "col": 7,
+              "x": 1795,
+              "y": 443,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A17-3-08",
+              "col": 8,
+              "x": 1815,
+              "y": 470,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A17-3-09",
+              "col": 9,
+              "x": 1833,
+              "y": 497,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "label": "VIP 18",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            {
+              "id": "A18-1-01",
+              "col": 1,
+              "x": 1776,
+              "y": 550,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-1-02",
+              "col": 2,
+              "x": 1789,
+              "y": 577,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-1-03",
+              "col": 3,
+              "x": 1801,
+              "y": 605,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-1-04",
+              "col": 4,
+              "x": 1811,
+              "y": 633,
+              "priceTier": 2,
+              "status": "reserved"
+            },
+            {
+              "id": "A18-1-05",
+              "col": 5,
+              "x": 1820,
+              "y": 662,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-1-06",
+              "col": 6,
+              "x": 1827,
+              "y": 691,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A18-1-07",
+              "col": 7,
+              "x": 1832,
+              "y": 721,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-1-08",
+              "col": 8,
+              "x": 1836,
+              "y": 751,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            {
+              "id": "A18-2-01",
+              "col": 1,
+              "x": 1812,
+              "y": 538,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-2-02",
+              "col": 2,
+              "x": 1827,
+              "y": 566,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-2-03",
+              "col": 3,
+              "x": 1839,
+              "y": 595,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A18-2-04",
+              "col": 4,
+              "x": 1850,
+              "y": 624,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-2-05",
+              "col": 5,
+              "x": 1859,
+              "y": 655,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A18-2-06",
+              "col": 6,
+              "x": 1867,
+              "y": 686,
+              "priceTier": 2,
+              "status": "held"
+            },
+            {
+              "id": "A18-2-07",
+              "col": 7,
+              "x": 1872,
+              "y": 717,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A18-2-08",
+              "col": 8,
+              "x": 1876,
+              "y": 748,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            {
+              "id": "A18-3-01",
+              "col": 1,
+              "x": 1849,
+              "y": 525,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-3-02",
+              "col": 2,
+              "x": 1864,
+              "y": 555,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-3-03",
+              "col": 3,
+              "x": 1877,
+              "y": 585,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-3-04",
+              "col": 4,
+              "x": 1889,
+              "y": 616,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-3-05",
+              "col": 5,
+              "x": 1898,
+              "y": 648,
+              "priceTier": 2,
+              "status": "sold"
+            },
+            {
+              "id": "A18-3-06",
+              "col": 6,
+              "x": 1906,
+              "y": 680,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-3-07",
+              "col": 7,
+              "x": 1912,
+              "y": 713,
+              "priceTier": 2,
+              "status": "available"
+            },
+            {
+              "id": "A18-3-08",
+              "col": 8,
+              "x": 1916,
+              "y": 746,
+              "priceTier": 2,
+              "status": "available"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
